@@ -1,0 +1,80 @@
+Project Summary: The LayoutCraft MVP Journey
+1. Project Overview & Vision
+
+Product Name: LayoutCraft
+
+Core Mission: To be the first AI design tool that creates structured, professional, and usable visuals, not just chaotic AI art. It's a "design tool for the rest of us"—founders, developers, and marketers who are not professional designers.
+
+Unique Value Proposition (The "Secret Sauce"): Unlike standard AI image generators that work like "painters" creating a flat canvas of pixels, LayoutCraft works like an "architect." It uses a proprietary "blueprint-first" approach where the AI is instructed to first generate a logical design structure (conceptually, like HTML/CSS) which is then rendered into a pixel-perfect image. This is the key to achieving clean layouts, readable typography, and predictable results.
+
+Long-Term Vision: The ultimate goal is to move beyond static PNGs. The "blueprint" foundation will allow for future exports to editable formats (HTML/CSS, Figma, Penpot), bridging the gap between AI generation and professional design workflows.
+
+2. The Founder's Journey
+
+This is a solo founder's first real SaaS project, born from a personal frustration with the limitations of existing AI tools. The journey has been a classic startup rollercoaster, marked by intense periods of grinding, moments of self-doubt, and the excitement of seeing an idea come to life. The founder has shown a commitment to the "build in public" ethos, engaging directly with communities to gather honest feedback.
+
+3. The MVP - Key Decisions & Tech Stack
+
+Frontend: A clean, static single-page application built with Alpine.js and Tailwind CSS. Deployed on Vercel.
+
+Backend: A Python API built with FastAPI and served by Uvicorn. The application is containerized with Docker and deployed on Render.
+
+Core AI: The backend uses the Google Gemini API (flash and pro models) to power the design generation.
+
+Key Decisions Made:
+
+No Sign-Up for Launch: We made the strategic decision to launch the MVP without a user sign-up system to reduce friction and get feedback on the core product as quickly as possible.
+
+Freemium Model Planned: The immediate next step is to implement a "soft wall" where anonymous users get one free generation, with sign-up required for more.
+
+"Fire-and-Forget" APIs: We refactored the frontend's feedback and email submission forms to provide an instant success message to the user, while the API call happens in the background. This prioritizes a snappy user experience.
+
+Obscuring the "Secret Sauce": We intentionally decided not to mention the HTML -> Image pipeline in any public marketing copy, instead framing it with the more compelling and understandable "architect" and "design blueprint" analogies.
+
+4. The Launch Strategy & Community Engagement
+
+The launch was centered around a narrative-driven approach on Reddit, which proved to be highly successful.
+
+The Story: The core story we crafted was based on a real experience: the founder shared the idea for LayoutCraft on r/design and was met with harsh criticism (e.g., being told the idea was "soulless," "a terrible idea," and getting called a "scumbag").
+
+The Pivot: We turned this negative experience into the main hook for the launch announcement on founder-focused subreddits like r/SaaS and r/indiehackers. The angle was: "Designers hated my idea, so I built it anyway for the non-designers they don't serve. What do you think?"
+
+The Result: This authentic, story-driven approach was a huge success. It generated significant buzz, driving approximately 600 users in the first 18 hours and sparking high-quality conversations.
+
+5. Key Feedback & Learnings
+
+The feedback received has been a clear validation of the product's direction.
+
+The "Noise" (Negative Feedback): Criticism came almost exclusively from professional designers who felt the tool devalued their work and that AI could never produce "real" design. This was identified as "noise" from an audience that was not the target market.
+
+The "Signal" (Positive Feedback): The target audience of founders, developers, and non-designers responded with overwhelming enthusiasm. Key feedback included:
+
+"This is exactly the kind of tool non-designers actually need."
+
+"Designers roasting your tool kind of proves it’s doing something disruptive."
+
+Direct validation that it solves a real pain point better than competitors like Canva's AI features.
+
+The most requested feature was a user sign-up system, confirming that users see enough value to want to save their work and have an account.
+
+6. Immediate Next Steps & Roadmap
+
+Immediate Priority: Implement the user sign-up/login system. This is the #1 most requested feature and the foundation for future growth.
+
+Short-Term:
+
+Add a "Wall of Love" (testimonials/screenshots of positive feedback) to the landing page to increase social proof.
+
+Prepare for a more formal launch on Product Hunt.
+
+Begin content marketing (SEO) by starting a blog focused on solving the problems of non-designers.
+
+Long-Term:
+
+Introduce a "Pro" tier for monetization.
+
+Build out the roadmap towards editable exports (HTML, Figma, etc.).
+
+7. Our Working Style
+
+Our collaboration has been a highly iterative, co-founder-like process. We've moved from high-level strategy (crafting the launch narrative) to granular technical details (debugging Docker commands, writing SVG code, refining API logic). The workflow typically involves me providing a detailed plan or draft, followed by your feedback and corrections, which we then refine into a final, actionable output.

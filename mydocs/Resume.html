@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shakir Majeed Mir - Backend Engineer</title>
+    <style>
+        :root {
+            --primary-color: #1a1a1a; /* Dark, data-focused */
+            --accent-color: #2563eb; /* Tech Blue - trustworthy & engineering heavy */
+            --text-color: #333;
+            --light-gray: #f8fafc;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.5;
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            background-color: #e2e8f0;
+        }
+        .container {
+            max-width: 850px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 40px 50px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            border-radius: 4px;
+        }
+        /* Header */
+        header {
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        .header-left h1 {
+            margin: 0;
+            font-size: 2.2em;
+            color: var(--primary-color);
+            letter-spacing: -0.5px;
+        }
+        .header-left h2 {
+            margin: 5px 0 0;
+            font-size: 1.1em;
+            color: var(--accent-color);
+            font-weight: 500;
+        }
+        .header-right {
+            text-align: right;
+            font-size: 0.9em;
+            color: #555;
+        }
+        .header-right a {
+            color: var(--accent-color);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 4px;
+        }
+        
+        /* Sections */
+        h3 {
+            color: var(--primary-color);
+            font-size: 1.1em;
+            border-left: 4px solid var(--accent-color);
+            padding-left: 10px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        
+        .section-content {
+            padding-left: 14px;
+        }
+
+        /* Summary */
+        .summary {
+            text-align: justify;
+            color: #444;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        .skill-category strong {
+            display: block;
+            color: var(--primary-color);
+            margin-bottom: 4px;
+            font-weight: 600;
+        }
+
+        /* Experience */
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 8px;
+        }
+        .job-title {
+            font-weight: 700;
+            font-size: 1.05em;
+            color: #000;
+        }
+        .company {
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+        .date {
+            font-style: italic;
+            color: #666;
+            font-size: 0.9em;
+        }
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+            color: #444;
+        }
+        li strong {
+            color: #000;
+            font-weight: 600;
+        }
+        li::marker {
+            color: var(--accent-color);
+        }
+
+        /* Projects */
+        .project-item {
+            margin-bottom: 20px;
+        }
+        .project-title {
+            font-weight: 700;
+            color: #333;
+        }
+        .project-link {
+            font-size: 0.9em;
+            color: var(--accent-color);
+            text-decoration: none;
+            margin-left: 10px;
+        }
+        .tech-stack {
+            font-size: 0.85em;
+            color: #666;
+            font-style: italic;
+            margin-top: 4px;
+            display: block;
+        }
+        /* Add this to your style block */
+        .bio-keyword {
+            font-weight: 500;  /* 600 is Semi-Bold. It's lighter than the standard <b> tag (700) */
+            /*color: #000000;    /* Pure black provides contrast against the dark gray body text */
+        }
+
+        /* Education */
+        .edu-item {
+            margin-bottom: 10px;
+        }
+
+        @media print {
+            body { background: white; }
+            .container { box-shadow: none; margin: 0; padding: 0; width: 100%; max-width: 100%; }
+            a { text-decoration: none; color: #000; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <div class="header-left">
+            <h1>Shakir Majeed Mir</h1>
+            <h2>Backend Engineer</h2>
+        </div>
+        <div class="header-right">
+            <div>+91 60066 23158</div>
+            <a href="mailto:mirshakirdah@gmail.com">mirshakirdah@gmail.com</a>
+            <a href="https://www.linkedin.com/in/shakir-majeed-mir-9098aa176">Linkedin Profile</a>
+            <div>Kupwara, Jammu and Kashmir, India</div>
+        </div>
+    </header>
+
+    <div class="section-content summary">
+<p>
+    Backend Engineer (4 YOE) specializing in architecting scalable, high-traffic 
+    <span class="bio-keyword">microservices</span> for e-commerce. Expert in transforming monolithic systems into resilient distributed architectures
+    using <span class="bio-keyword">Java</span> and the <span class="bio-keyword">Spring Boot</span> ecosystem. 
+    Core technical competencies include event-driven design, distributed caching, real-time data pipelines, 
+    and resolving complex <span class="bio-keyword">concurrency/multithreading</span> challenges. 
+    Adept at leveraging <span class="bio-keyword">Generative AI</span> to accelerate development workflows. 
+    Proven track record of leading <span class="bio-keyword">end-to-end implementation</span>, 
+    mentoring junior engineers, and driving <span class="bio-keyword">technical strategy</span> 
+    in collaboration with product stakeholders.
+</p>
+    </div>
+
+    <h3>Technical Skills</h3>
+    <div class="section-content skills-grid">
+        <div class="skill-category">
+            <strong>Languages & Frameworks</strong>
+            Java, Spring Boot
+        </div>
+        <div class="skill-category">
+            <strong>Databases & Caching</strong>
+            MySQL, ClickHouse, MongoDB, Redis
+        </div>
+        <div class="skill-category">
+            <strong>Distributed Systems</strong>
+            Kafka, Amazon SQS,
+        </div>
+        <div class="skill-category">
+            <strong>Architecture Patterns</strong>
+            Microservices, Event-Driven Design, Distributed Caching
+        </div>
+    </div>
+
+    <h3>Professional Experience</h3>
+    <div class="section-content">
+        
+        <div style="margin-bottom: 25px;">
+            <div class="job-header">
+                <div>
+                    <span class="job-title">Software Engineer - SDE</span> | <span class="company">Country Delight</span>
+                </div>
+                <span class="date">Jul 2024 – Present</span>
+            </div>
+            <ul>
+                <li>Spearheaded the design and development of an enterprise-grade analytics platform enabling real-time tracking and visualization of user behavior, system events, and business metrics across all product touchpoints.</li>
+                <li>Architected a high-throughput <span class="bio-keyword">data pipeline</span> leveraging ClickHouse for OLAP queries and Kafka for event streaming, processing millions of events daily with sub-second latency and enabling data-driven decision making across teams.</li>
+                <li>Architected and deployed a dynamic offer engine microservice that intelligently applies cart-level promotions in real-time, resulting in a 10% increase in Average Order Value and significantly improving customer conversion rates.</li>
+                <li>Designed a resilient, scalable architecture utilizing asynchronous messaging (SQS, Kafka), multi-layer distributed caching (Redis), and fault-tolerance patterns including circuit breakers and retry mechanisms to ensure 99.9% uptime during peak traffic.</li>
+                <li>Implemented sophisticated caching strategies that reduced database load by 40% while maintaining data consistency across distributed systems.</li>
+            </ul>
+        </div>
+
+        <div style="margin-bottom: 25px;">
+            <div class="job-header">
+                <div>
+                    <span class="job-title">Associate Software Engineer</span> | <span class="company">Country Delight</span>
+                </div>
+                <span class="date">Jul 2022 – Jul 2024</span>
+            </div>
+            <ul>
+                <li>Led the extraction and migration of the referral program from a legacy monolith into an independent, scalable microservice, reducing primary application load by 10% and improving system reliability and maintainability.</li>
+                <li>Designed and implemented comprehensive event tracking infrastructure integrating with MoEngage and AppsFlyer, enabling marketing teams to analyze user journeys and optimize campaigns based on real behavioral data.</li>
+                <li>Built robust event processing pipelines using SQS, Kafka, and AWS Lambda, ensuring reliable delivery and processing of millions of events with automatic retry logic and dead-letter queue handling.</li>
+            </ul>
+        </div>
+
+        <div style="margin-bottom: 25px;">
+            <div class="job-header">
+                <div>
+                    <span class="job-title">Software Engineer Intern</span> | <span class="company">Country Delight</span>
+                </div>
+                <span class="date">Jan 2022 – Jul 2022</span>
+            </div>
+            <ul>
+                <li>Engineered a bidirectional data synchronization system between MySQL and MongoDB databases, enabling real-time consistency across heterogeneous data stores using event-driven architecture and scheduled reconciliation jobs.</li>
+                <li>Developed promotional coupon system for membership plans, enabling customers to purchase subscriptions at discounted rates through redeemable coupon codes, driving increased membership conversions.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <h3>Personal Projects</h3>
+    <div class="section-content">
+        <div class="project-item">
+            <div>
+                <span class="project-title">LayoutCraft - Al-Powered Design Generator</span>
+                <a href="https://layoutcraft.tech" class="project-link">layoutcraft.tech</a>
+            </div>
+            <span class="tech-stack">Tech Stack: Python (FastAPI), Google Gemini API, Playwright, Vanilla JavaScript</span>
+            <ul>
+                <li>Built a full-stack SaaS platform that revolutionizes Al-generated design by producing pixel-perfect layouts with accurate typography and positioning—addressing the fundamental limitation of traditional image generation models.</li>
+                <li>Developed an innovative architecture where Al generates semantic design specifications that are programmatically rendered into production-ready visuals, ensuring consistency and precision impossible with diffusion models.</li>
+                <li>Implemented intelligent iterative editing system allowing users to refine designs through natural language prompts while maintaining design context and history across modifications.</li>
+                <li>Engineered automated rendering pipeline using headless browser technology to capture high-fidelity outputs at scale, with optimized performance for concurrent user sessions.</li>
+            </ul>
+        </div>
+    </div>
+
+    <h3>Education</h3>
+    <div class="section-content">
+        <div class="edu-item">
+            <div class="job-header">
+                <div>
+                    <span class="job-title">Bachelor of Technology in Computer Science</span>
+                </div>
+                <span class="date">2018 – 2022</span>
+            </div>
+            <div>KIET Group of Institutions, Ghaziabad</div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
